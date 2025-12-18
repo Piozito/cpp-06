@@ -30,7 +30,6 @@ private:
     ScalarConverter();
     ~ScalarConverter();
     ScalarConverter(const ScalarConverter &copy);
-    ~ScalarConverter();
     ScalarConverter &operator=(ScalarConverter const &a);
 
 public:
