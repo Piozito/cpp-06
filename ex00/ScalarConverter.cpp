@@ -6,11 +6,31 @@
 /*   By: aaleixo- <aaleixo-@student.42lisboa.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/15 10:57:34 by aaleixo-          #+#    #+#             */
-/*   Updated: 2025/12/18 10:20:31 by aaleixo-         ###   ########.fr       */
+/*   Updated: 2025/12/18 12:16:00 by aaleixo-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ScalarConverter.hpp"
+
+ScalarConverter::ScalarConverter()
+{
+}
+
+ScalarConverter::ScalarConverter(const ScalarConverter &copy)
+{
+    *this = copy;
+}
+
+ScalarConverter::~ScalarConverter()
+{
+}
+
+ScalarConverter &ScalarConverter::operator=(ScalarConverter const &a)
+{
+    if (this != &a)
+        *this = a;
+    return *this;
+}
 
 static bool getFabs(double num)
 {

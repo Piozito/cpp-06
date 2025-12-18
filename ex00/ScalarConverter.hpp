@@ -6,7 +6,7 @@
 /*   By: aaleixo- <aaleixo-@student.42lisboa.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/15 10:55:28 by aaleixo-          #+#    #+#             */
-/*   Updated: 2025/12/18 10:13:22 by aaleixo-         ###   ########.fr       */
+/*   Updated: 2025/12/18 11:59:50 by aaleixo-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,6 +29,9 @@ class ScalarConverter
 private:
     ScalarConverter();
     ~ScalarConverter();
+    ScalarConverter(const ScalarConverter &copy);
+    ~ScalarConverter();
+    ScalarConverter &operator=(ScalarConverter const &a);
 
 public:
     static void convert(std::string input);
